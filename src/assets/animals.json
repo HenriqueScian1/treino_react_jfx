@@ -1,0 +1,154 @@
+[
+  {
+    "nome": "Onça-pintada",
+    "pais_de_origem": "Brasil",
+    "classe": "Mamífero",
+    "expectativa_de_vida": "12-15 anos",
+    "alimentacao": "Carnívoro",
+    "peso_medio_kg": 100,
+    "populacao_estimativa": 15000,
+    "curiosidades": [
+      "Maior felino das Américas",
+      "Excelente nadadora",
+      "Mordida mais forte entre os felinos"
+    ],
+    "habitat": {
+      "continente": "América do Sul",
+      "tipo": "Florestas tropicais e savanas",
+      "clima": "Tropical úmido"
+    }
+  },
+  {
+    "nome": "Elefante-africano",
+    "pais_de_origem": "África",
+    "classe": "Mamífero",
+    "expectativa_de_vida": "60-70 anos",
+    "alimentacao": "Herbívoro",
+    "peso_medio_kg": 6000,
+    "populacao_estimativa": 415000,
+    "curiosidades": [
+      "Maior animal terrestre",
+      "Possui uma tromba versátil",
+      "Vivem em grupos matriarcais"
+    ],
+    "habitat": {
+      "continente": "África",
+      "tipo": "Savanas, florestas e desertos",
+      "clima": "Tropical e subtropical"
+    }
+  },
+  {
+    "nome": "Pinguim-imperador",
+    "pais_de_origem": "Antártida",
+    "classe": "Ave",
+    "expectativa_de_vida": "15-20 anos",
+    "alimentacao": "Carnívoro (peixes, krill)",
+    "peso_medio_kg": 30,
+    "populacao_estimativa": 595000,
+    "curiosidades": [
+      "Maior espécie de pinguim",
+      "Resistente ao frio extremo",
+      "Realiza longas migrações"
+    ],
+    "habitat": {
+      "continente": "Antártida",
+      "tipo": "Regiões geladas e costeiras",
+      "clima": "Polar"
+    }
+  },
+  {
+    "nome": "Canguru-vermelho",
+    "pais_de_origem": "Austrália",
+    "classe": "Mamífero",
+    "expectativa_de_vida": "22 anos",
+    "alimentacao": "Herbívoro",
+    "peso_medio_kg": 85,
+    "populacao_estimativa": 11000000,
+    "curiosidades": [
+      "Maior espécie de canguru",
+      "Pode saltar até 9 metros",
+      "Usa a cauda para equilíbrio"
+    ],
+    "habitat": {
+      "continente": "Oceania",
+      "tipo": "Planícies e áreas semiáridas",
+      "clima": "Árido e semiárido"
+    }
+  },
+  {
+    "nome": "Urso-pardo",
+    "pais_de_origem": "América do Norte e Eurásia",
+    "classe": "Mamífero",
+    "expectativa_de_vida": "20-30 anos",
+    "alimentacao": "Onívoro",
+    "peso_medio_kg": 270,
+    "populacao_estimativa": 200000,
+    "curiosidades": [
+      "Podem correr a até 56 km/h",
+      "Hibernam durante o inverno",
+      "Excelentes nadadores"
+    ],
+    "habitat": {
+      "continente": "América do Norte e Europa/Ásia",
+      "tipo": "Florestas, montanhas e tundras",
+      "clima": "Temperado e subártico"
+    }
+  },
+  {
+    "nome": "Lobo-cinzento",
+    "pais_de_origem": "Hemisfério Norte",
+    "classe": "Mamífero",
+    "expectativa_de_vida": "6-8 anos na natureza",
+    "alimentacao": "Carnívoro",
+    "peso_medio_kg": 45,
+    "populacao_estimativa": 300000,
+    "curiosidades": [
+      "Vivem em matilhas organizadas",
+      "Podem percorrer longas distâncias",
+      "Comunicação por uivos"
+    ],
+    "habitat": {
+      "continente": "América do Norte, Europa e Ásia",
+      "tipo": "Florestas, tundras e montanhas",
+      "clima": "Temperado, subártico e ártico"
+    }
+  },
+  {
+    "nome": "Golfinho-nariz-de-garrafa",
+    "pais_de_origem": "Oceanos tropicais e temperados",
+    "classe": "Mamífero marinho",
+    "expectativa_de_vida": "40-60 anos",
+    "alimentacao": "Carnívoro (peixes e lulas)",
+    "peso_medio_kg": 300,
+    "populacao_estimativa": 600000,
+    "curiosidades": [
+      "Altamente inteligente",
+      "Capaz de usar ferramentas",
+      "Comunicação por sons complexos"
+    ],
+    "habitat": {
+      "continente": "Todos os continentes costeiros",
+      "tipo": "Zonas costeiras e oceânicas",
+      "clima": "Tropical e temperado"
+    }
+  },
+  {
+    "nome": "Tartaruga-de-couro",
+    "pais_de_origem": "Oceanos tropicais e subtropicais",
+    "classe": "Réptil marinho",
+    "expectativa_de_vida": "45-50 anos",
+    "alimentacao": "Carnívoro (medusas)",
+    "peso_medio_kg": 700,
+    "populacao_estimativa": 34000,
+    "curiosidades": [
+      "Maior espécie de tartaruga marinha",
+      "Capaz de mergulhar a grandes profundidades",
+      "Carapaça flexível em vez de dura"
+    ],
+    "habitat": {
+      "continente": "Todos os continentes costeiros",
+      "tipo": "Oceanos abertos e praias de desova",
+      "clima": "Tropical e subtropical"
+    }
+  }
+]
